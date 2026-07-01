@@ -1,0 +1,6 @@
+{
+  "image_path": "/home/rajaa/scene_caption/data/visual_genome/images/1015.jpg",
+  "error": "Pas assez d'objets détectés (1 < 2)",
+  "objects": [],
+  "relations": []
+}

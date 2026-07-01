@@ -1,0 +1,4399 @@
+{
+  "image_path": "/home/rajaa/scene_caption/data/visual_genome/images/70.jpg",
+  "image_size": [
+    446,
+    600
+  ],
+  "num_objects": 24,
+  "num_relations": 679,
+  "objects": [
+    {
+      "id": 0,
+      "coco_label": "person",
+      "vg_label": "person",
+      "vg_index": 8510,
+      "box": [
+        365.3672180175781,
+        127.98737335205078,
+        404.72210693359375,
+        227.9762725830078
+      ],
+      "score": 0.9956932663917542
+    },
+    {
+      "id": 1,
+      "coco_label": "person",
+      "vg_label": "person",
+      "vg_index": 8510,
+      "box": [
+        487.5287780761719,
+        150.3753204345703,
+        516.2575073242188,
+        249.28842163085938
+      ],
+      "score": 0.995233952999115
+    },
+    {
+      "id": 2,
+      "coco_label": "person",
+      "vg_label": "person",
+      "vg_index": 8510,
+      "box": [
+        403.6687927246094,
+        120.66123962402344,
+        451.2021789550781,
+        278.231201171875
+      ],
+      "score": 0.9948167204856873
+    },
+    {
+      "id": 3,
+      "coco_label": "person",
+      "vg_label": "person",
+      "vg_index": 8510,
+      "box": [
+        176.4702606201172,
+        188.09400939941406,
+        309.4737854003906,
+        304.9483947753906
+      ],
+      "score": 0.9947616457939148
+    },
+    {
+      "id": 4,
+      "coco_label": "person",
+      "vg_label": "person",
+      "vg_index": 8510,
+      "box": [
+        448.77008056640625,
+        124.58845520019531,
+        496.3438720703125,
+        264.9344177246094
+      ],
+      "score": 0.9926359057426453
+    },
+    {
+      "id": 5,
+      "coco_label": "person",
+      "vg_label": "person",
+      "vg_index": 8510,
+      "box": [
+        48.05409622192383,
+        211.19435119628906,
+        169.00689697265625,
+        321.2301940917969
+      ],
+      "score": 0.9579833745956421
+    },
+    {
+      "id": 6,
+      "coco_label": "person",
+      "vg_label": "person",
+      "vg_index": 8510,
+      "box": [
+        255.46173095703125,
+        183.7784423828125,
+        361.5560607910156,
+        293.7369689941406
+      ],
+      "score": 0.9262325763702393
+    },
+    {
+      "id": 7,
+      "coco_label": "handbag",
+      "vg_label": "bag",
+      "vg_index": 545,
+      "box": [
+        389.16064453125,
+        204.44491577148438,
+        414.0903625488281,
+        238.9296875
+      ],
+      "score": 0.8667765259742737
+    },
+    {
+      "id": 8,
+      "coco_label": "handbag",
+      "vg_label": "bag",
+      "vg_index": 545,
+      "box": [
+        444.3866882324219,
+        205.6892547607422,
+        461.0584716796875,
+        237.89125061035156
+      ],
+      "score": 0.7150699496269226
+    },
+    {
+      "id": 9,
+      "coco_label": "person",
+      "vg_label": "person",
+      "vg_index": 8510,
+      "box": [
+        260.009521484375,
+        183.98524475097656,
+        308.50750732421875,
+        262.2795715332031
+      ],
+      "score": 0.6817559599876404
+    },
+    {
+      "id": 10,
+      "coco_label": "chair",
+      "vg_label": "chair",
+      "vg_index": 2690,
+      "box": [
+        288.4172668457031,
+        277.46453857421875,
+        593.4156494140625,
+        443.49737548828125
+      ],
+      "score": 0.6099900007247925
+    },
+    {
+      "id": 11,
+      "coco_label": "laptop",
+      "vg_label": "laptop",
+      "vg_index": 6601,
+      "box": [
+        271.7403869628906,
+        257.0130920410156,
+        332.5670166015625,
+        294.1707458496094
+      ],
+      "score": 0.5401617884635925
+    },
+    {
+      "id": 12,
+      "coco_label": "chair",
+      "vg_label": "chair",
+      "vg_index": 2690,
+      "box": [
+        69.47693634033203,
+        302.2161865234375,
+        310.9233703613281,
+        442.1522216796875
+      ],
+      "score": 0.5246689319610596
+    },
+    {
+      "id": 13,
+      "coco_label": "couch",
+      "vg_label": "couch",
+      "vg_index": 3352,
+      "box": [
+        65.80472564697266,
+        296.9042663574219,
+        306.248291015625,
+        443.2224426269531
+      ],
+      "score": 0.517128586769104
+    },
+    {
+      "id": 14,
+      "coco_label": "suitcase",
+      "vg_label": "suitcase",
+      "vg_index": 11471,
+      "box": [
+        389.5084533691406,
+        242.7469482421875,
+        405.11053466796875,
+        281.79705810546875
+      ],
+      "score": 0.4842255413532257
+    },
+    {
+      "id": 15,
+      "coco_label": "cell phone",
+      "vg_label": "phone",
+      "vg_index": 8551,
+      "box": [
+        104.95559692382812,
+        241.02456665039062,
+        115.5382080078125,
+        248.8516082763672
+      ],
+      "score": 0.46730008721351624
+    },
+    {
+      "id": 16,
+      "coco_label": "chair",
+      "vg_label": "chair",
+      "vg_index": 2690,
+      "box": [
+        149.69757080078125,
+        255.38894653320312,
+        179.8988800048828,
+        289.3460693359375
+      ],
+      "score": 0.4590863585472107
+    },
+    {
+      "id": 17,
+      "coco_label": "laptop",
+      "vg_label": "laptop",
+      "vg_index": 6601,
+      "box": [
+        148.83880615234375,
+        256.05377197265625,
+        178.94842529296875,
+        286.7844543457031
+      ],
+      "score": 0.44589129090309143
+    },
+    {
+      "id": 18,
+      "coco_label": "bench",
+      "vg_label": "bench",
+      "vg_index": 946,
+      "box": [
+        285.16937255859375,
+        283.7535400390625,
+        595.5717163085938,
+        441.5453186035156
+      ],
+      "score": 0.4187812805175781
+    },
+    {
+      "id": 19,
+      "coco_label": "book",
+      "vg_label": "book",
+      "vg_index": 1694,
+      "box": [
+        421.1953430175781,
+        204.25466918945312,
+        445.2398681640625,
+        231.87841796875
+      ],
+      "score": 0.394713819026947
+    },
+    {
+      "id": 20,
+      "coco_label": "handbag",
+      "vg_label": "bag",
+      "vg_index": 545,
+      "box": [
+        509.3846435546875,
+        228.7279815673828,
+        537.1809692382812,
+        246.9318084716797
+      ],
+      "score": 0.3481023907661438
+    },
+    {
+      "id": 21,
+      "coco_label": "couch",
+      "vg_label": "couch",
+      "vg_index": 3352,
+      "box": [
+        71.40250396728516,
+        280.84814453125,
+        497.25592041015625,
+        443.09326171875
+      ],
+      "score": 0.33368024230003357
+    },
+    {
+      "id": 22,
+      "coco_label": "suitcase",
+      "vg_label": "suitcase",
+      "vg_index": 11471,
+      "box": [
+        390.1492004394531,
+        207.91842651367188,
+        414.6112060546875,
+        237.2410430908203
+      ],
+      "score": 0.32258570194244385
+    },
+    {
+      "id": 23,
+      "coco_label": "handbag",
+      "vg_label": "bag",
+      "vg_index": 545,
+      "box": [
+        420.4396057128906,
+        203.49398803710938,
+        446.6179504394531,
+        232.96778869628906
+      ],
+      "score": 0.319679319858551
+    }
+  ],
+  "relations": [
+    {
+      "subject": 11,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.6712782382965088
+    },
+    {
+      "subject": 11,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.6430043578147888
+    },
+    {
+      "subject": 17,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.6427677869796753
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.6035704612731934
+    },
+    {
+      "subject": 17,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.5844504237174988
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.5754781365394592
+    },
+    {
+      "subject": 19,
+      "predicate": "in",
+      "object": 20,
+      "confidence": 0.5712859630584717
+    },
+    {
+      "subject": 19,
+      "predicate": "in",
+      "object": 23,
+      "confidence": 0.5338757038116455
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.5238021016120911
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.5224412679672241
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.5197765827178955
+    },
+    {
+      "subject": 9,
+      "predicate": "sitting on",
+      "object": 21,
+      "confidence": 0.49251818656921387
+    },
+    {
+      "subject": 11,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.4918220341205597
+    },
+    {
+      "subject": 19,
+      "predicate": "in",
+      "object": 8,
+      "confidence": 0.4882628619670868
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.48299673199653625
+    },
+    {
+      "subject": 1,
+      "predicate": "holding",
+      "object": 19,
+      "confidence": 0.47529733180999756
+    },
+    {
+      "subject": 3,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.47039806842803955
+    },
+    {
+      "subject": 5,
+      "predicate": "sitting on",
+      "object": 21,
+      "confidence": 0.46728917956352234
+    },
+    {
+      "subject": 6,
+      "predicate": "sitting on",
+      "object": 21,
+      "confidence": 0.461282879114151
+    },
+    {
+      "subject": 2,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.45382803678512573
+    },
+    {
+      "subject": 3,
+      "predicate": "sitting on",
+      "object": 13,
+      "confidence": 0.4509502053260803
+    },
+    {
+      "subject": 17,
+      "predicate": "on",
+      "object": 16,
+      "confidence": 0.4497656524181366
+    },
+    {
+      "subject": 3,
+      "predicate": "sitting on",
+      "object": 21,
+      "confidence": 0.44958892464637756
+    },
+    {
+      "subject": 5,
+      "predicate": "sitting on",
+      "object": 13,
+      "confidence": 0.44943881034851074
+    },
+    {
+      "subject": 19,
+      "predicate": "in",
+      "object": 22,
+      "confidence": 0.4473438560962677
+    },
+    {
+      "subject": 5,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.4465470612049103
+    },
+    {
+      "subject": 15,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.4428575038909912
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.4394519031047821
+    },
+    {
+      "subject": 4,
+      "predicate": "holding",
+      "object": 19,
+      "confidence": 0.4382656216621399
+    },
+    {
+      "subject": 4,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.4352305233478546
+    },
+    {
+      "subject": 19,
+      "predicate": "in",
+      "object": 7,
+      "confidence": 0.4331836402416229
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.4235434830188751
+    },
+    {
+      "subject": 19,
+      "predicate": "in",
+      "object": 14,
+      "confidence": 0.4231676459312439
+    },
+    {
+      "subject": 0,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.41628846526145935
+    },
+    {
+      "subject": 17,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.4109199345111847
+    },
+    {
+      "subject": 11,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.4101901948451996
+    },
+    {
+      "subject": 14,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.40896204113960266
+    },
+    {
+      "subject": 6,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.40740838646888733
+    },
+    {
+      "subject": 2,
+      "predicate": "holding",
+      "object": 19,
+      "confidence": 0.4064670205116272
+    },
+    {
+      "subject": 1,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.4040256440639496
+    },
+    {
+      "subject": 1,
+      "predicate": "sitting on",
+      "object": 18,
+      "confidence": 0.3982730507850647
+    },
+    {
+      "subject": 6,
+      "predicate": "holding",
+      "object": 19,
+      "confidence": 0.3978847861289978
+    },
+    {
+      "subject": 9,
+      "predicate": "sitting on",
+      "object": 18,
+      "confidence": 0.3969081938266754
+    },
+    {
+      "subject": 9,
+      "predicate": "sitting on",
+      "object": 13,
+      "confidence": 0.3919640779495239
+    },
+    {
+      "subject": 5,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.3861662447452545
+    },
+    {
+      "subject": 3,
+      "predicate": "holding",
+      "object": 19,
+      "confidence": 0.38271376490592957
+    },
+    {
+      "subject": 3,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.3796447217464447
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.37841475009918213
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.3775831460952759
+    },
+    {
+      "subject": 14,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.3697696328163147
+    },
+    {
+      "subject": 15,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.36677777767181396
+    },
+    {
+      "subject": 9,
+      "predicate": "holding",
+      "object": 19,
+      "confidence": 0.36670005321502686
+    },
+    {
+      "subject": 6,
+      "predicate": "sitting on",
+      "object": 18,
+      "confidence": 0.36485210061073303
+    },
+    {
+      "subject": 3,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.36102887988090515
+    },
+    {
+      "subject": 6,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.35915327072143555
+    },
+    {
+      "subject": 9,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.3565940856933594
+    },
+    {
+      "subject": 5,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.3564869165420532
+    },
+    {
+      "subject": 6,
+      "predicate": "sitting on",
+      "object": 13,
+      "confidence": 0.3498557209968567
+    },
+    {
+      "subject": 6,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.3429855406284332
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.3375057578086853
+    },
+    {
+      "subject": 9,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.33657827973365784
+    },
+    {
+      "subject": 3,
+      "predicate": "sitting on",
+      "object": 18,
+      "confidence": 0.33584070205688477
+    },
+    {
+      "subject": 9,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.33255019783973694
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.3281089961528778
+    },
+    {
+      "subject": 20,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.32503944635391235
+    },
+    {
+      "subject": 0,
+      "predicate": "holding",
+      "object": 19,
+      "confidence": 0.32170361280441284
+    },
+    {
+      "subject": 22,
+      "predicate": "in",
+      "object": 8,
+      "confidence": 0.315196692943573
+    },
+    {
+      "subject": 1,
+      "predicate": "holding",
+      "object": 7,
+      "confidence": 0.3143779933452606
+    },
+    {
+      "subject": 9,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.31268006563186646
+    },
+    {
+      "subject": 6,
+      "predicate": "holding",
+      "object": 23,
+      "confidence": 0.31098124384880066
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.31012609601020813
+    },
+    {
+      "subject": 5,
+      "predicate": "in",
+      "object": 16,
+      "confidence": 0.3084668219089508
+    },
+    {
+      "subject": 0,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.30547255277633667
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 19,
+      "confidence": 0.3043000102043152
+    },
+    {
+      "subject": 11,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.30236396193504333
+    },
+    {
+      "subject": 22,
+      "predicate": "in",
+      "object": 7,
+      "confidence": 0.2993631064891815
+    },
+    {
+      "subject": 4,
+      "predicate": "holding",
+      "object": 7,
+      "confidence": 0.29802098870277405
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.2979154884815216
+    },
+    {
+      "subject": 9,
+      "predicate": "holding",
+      "object": 23,
+      "confidence": 0.2977113127708435
+    },
+    {
+      "subject": 13,
+      "predicate": "has",
+      "object": 17,
+      "confidence": 0.29360276460647583
+    },
+    {
+      "subject": 3,
+      "predicate": "in",
+      "object": 16,
+      "confidence": 0.2934049665927887
+    },
+    {
+      "subject": 1,
+      "predicate": "holding",
+      "object": 23,
+      "confidence": 0.2930123209953308
+    },
+    {
+      "subject": 6,
+      "predicate": "holding",
+      "object": 8,
+      "confidence": 0.29077067971229553
+    },
+    {
+      "subject": 5,
+      "predicate": "sitting on",
+      "object": 18,
+      "confidence": 0.2905835807323456
+    },
+    {
+      "subject": 4,
+      "predicate": "sitting on",
+      "object": 18,
+      "confidence": 0.2873544692993164
+    },
+    {
+      "subject": 15,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.28715449571609497
+    },
+    {
+      "subject": 0,
+      "predicate": "sitting on",
+      "object": 18,
+      "confidence": 0.28625550866127014
+    },
+    {
+      "subject": 2,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.2830478549003601
+    },
+    {
+      "subject": 3,
+      "predicate": "holding",
+      "object": 7,
+      "confidence": 0.2806597650051117
+    },
+    {
+      "subject": 2,
+      "predicate": "sitting on",
+      "object": 18,
+      "confidence": 0.28033947944641113
+    },
+    {
+      "subject": 22,
+      "predicate": "in",
+      "object": 14,
+      "confidence": 0.2801867127418518
+    },
+    {
+      "subject": 4,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.2784786820411682
+    },
+    {
+      "subject": 12,
+      "predicate": "has",
+      "object": 17,
+      "confidence": 0.2769431471824646
+    },
+    {
+      "subject": 3,
+      "predicate": "using",
+      "object": 11,
+      "confidence": 0.2765199840068817
+    },
+    {
+      "subject": 3,
+      "predicate": "holding",
+      "object": 23,
+      "confidence": 0.2753569781780243
+    },
+    {
+      "subject": 22,
+      "predicate": "in",
+      "object": 23,
+      "confidence": 0.274081826210022
+    },
+    {
+      "subject": 0,
+      "predicate": "holding",
+      "object": 8,
+      "confidence": 0.2713111937046051
+    },
+    {
+      "subject": 4,
+      "predicate": "holding",
+      "object": 23,
+      "confidence": 0.2699233889579773
+    },
+    {
+      "subject": 7,
+      "predicate": "in",
+      "object": 14,
+      "confidence": 0.2696574926376343
+    },
+    {
+      "subject": 1,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.2695978879928589
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 14,
+      "confidence": 0.26720792055130005
+    },
+    {
+      "subject": 2,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.26090970635414124
+    },
+    {
+      "subject": 14,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.2605559527873993
+    },
+    {
+      "subject": 5,
+      "predicate": "on",
+      "object": 15,
+      "confidence": 0.260293185710907
+    },
+    {
+      "subject": 3,
+      "predicate": "holding",
+      "object": 8,
+      "confidence": 0.2599003314971924
+    },
+    {
+      "subject": 17,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.2590279281139374
+    },
+    {
+      "subject": 12,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.25612151622772217
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 4,
+      "confidence": 0.25583896040916443
+    },
+    {
+      "subject": 3,
+      "predicate": "using",
+      "object": 17,
+      "confidence": 0.25575536489486694
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 14,
+      "confidence": 0.2542460560798645
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 8,
+      "confidence": 0.24619273841381073
+    },
+    {
+      "subject": 10,
+      "predicate": "has",
+      "object": 14,
+      "confidence": 0.24586127698421478
+    },
+    {
+      "subject": 5,
+      "predicate": "using",
+      "object": 17,
+      "confidence": 0.24513213336467743
+    },
+    {
+      "subject": 9,
+      "predicate": "holding",
+      "object": 8,
+      "confidence": 0.24408532679080963
+    },
+    {
+      "subject": 6,
+      "predicate": "holding",
+      "object": 7,
+      "confidence": 0.24372707307338715
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.24311164021492004
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 2,
+      "confidence": 0.24257344007492065
+    },
+    {
+      "subject": 1,
+      "predicate": "holding",
+      "object": 8,
+      "confidence": 0.24038894474506378
+    },
+    {
+      "subject": 7,
+      "predicate": "in",
+      "object": 8,
+      "confidence": 0.24031667411327362
+    },
+    {
+      "subject": 13,
+      "predicate": "has",
+      "object": 16,
+      "confidence": 0.24015307426452637
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 8,
+      "confidence": 0.2395186424255371
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 1,
+      "confidence": 0.23800256848335266
+    },
+    {
+      "subject": 0,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.23641613125801086
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.2344881296157837
+    },
+    {
+      "subject": 9,
+      "predicate": "in",
+      "object": 16,
+      "confidence": 0.23344910144805908
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 0,
+      "confidence": 0.23344402015209198
+    },
+    {
+      "subject": 2,
+      "predicate": "holding",
+      "object": 7,
+      "confidence": 0.2332281619310379
+    },
+    {
+      "subject": 18,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.23177634179592133
+    },
+    {
+      "subject": 10,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.22921137511730194
+    },
+    {
+      "subject": 7,
+      "predicate": "in",
+      "object": 22,
+      "confidence": 0.22821886837482452
+    },
+    {
+      "subject": 23,
+      "predicate": "in",
+      "object": 8,
+      "confidence": 0.22742587327957153
+    },
+    {
+      "subject": 2,
+      "predicate": "holding",
+      "object": 23,
+      "confidence": 0.22620822489261627
+    },
+    {
+      "subject": 6,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.22567211091518402
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 22,
+      "confidence": 0.22527557611465454
+    },
+    {
+      "subject": 2,
+      "predicate": "holding",
+      "object": 8,
+      "confidence": 0.2243492603302002
+    },
+    {
+      "subject": 20,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.22411267459392548
+    },
+    {
+      "subject": 5,
+      "predicate": "in",
+      "object": 12,
+      "confidence": 0.22365055978298187
+    },
+    {
+      "subject": 6,
+      "predicate": "in",
+      "object": 16,
+      "confidence": 0.2228163629770279
+    },
+    {
+      "subject": 12,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.222174733877182
+    },
+    {
+      "subject": 3,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.22174251079559326
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 4,
+      "confidence": 0.21854352951049805
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 22,
+      "confidence": 0.21614401042461395
+    },
+    {
+      "subject": 7,
+      "predicate": "in",
+      "object": 23,
+      "confidence": 0.21554775536060333
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 8,
+      "confidence": 0.21506920456886292
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.214933380484581
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 16,
+      "confidence": 0.2146826982498169
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 14,
+      "confidence": 0.2141866385936737
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 20,
+      "confidence": 0.21409912407398224
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 19,
+      "confidence": 0.21294337511062622
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 19,
+      "confidence": 0.2129228413105011
+    },
+    {
+      "subject": 4,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.21226271986961365
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.20910362899303436
+    },
+    {
+      "subject": 12,
+      "predicate": "next to",
+      "object": 10,
+      "confidence": 0.2089301496744156
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 14,
+      "confidence": 0.2075868844985962
+    },
+    {
+      "subject": 3,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.20751851797103882
+    },
+    {
+      "subject": 9,
+      "predicate": "holding",
+      "object": 7,
+      "confidence": 0.20709486305713654
+    },
+    {
+      "subject": 23,
+      "predicate": "in",
+      "object": 14,
+      "confidence": 0.2063564509153366
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 14,
+      "confidence": 0.2062547206878662
+    },
+    {
+      "subject": 0,
+      "predicate": "holding",
+      "object": 23,
+      "confidence": 0.2057144045829773
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.20560261607170105
+    },
+    {
+      "subject": 16,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.20468077063560486
+    },
+    {
+      "subject": 16,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.20409539341926575
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 2,
+      "confidence": 0.20313937962055206
+    },
+    {
+      "subject": 7,
+      "predicate": "in",
+      "object": 20,
+      "confidence": 0.20236170291900635
+    },
+    {
+      "subject": 6,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.20231305062770844
+    },
+    {
+      "subject": 4,
+      "predicate": "holding",
+      "object": 8,
+      "confidence": 0.2008361518383026
+    },
+    {
+      "subject": 6,
+      "predicate": "sitting on",
+      "object": 12,
+      "confidence": 0.2004619538784027
+    },
+    {
+      "subject": 10,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.19941182434558868
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 2,
+      "confidence": 0.19916115701198578
+    },
+    {
+      "subject": 9,
+      "predicate": "in",
+      "object": 10,
+      "confidence": 0.1991175264120102
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 7,
+      "confidence": 0.19871610403060913
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 0,
+      "confidence": 0.19843460619449615
+    },
+    {
+      "subject": 5,
+      "predicate": "holding",
+      "object": 15,
+      "confidence": 0.19825443625450134
+    },
+    {
+      "subject": 1,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.19684870541095734
+    },
+    {
+      "subject": 9,
+      "predicate": "sitting on",
+      "object": 12,
+      "confidence": 0.19595478475093842
+    },
+    {
+      "subject": 5,
+      "predicate": "looking at",
+      "object": 11,
+      "confidence": 0.19538375735282898
+    },
+    {
+      "subject": 3,
+      "predicate": "sitting on",
+      "object": 12,
+      "confidence": 0.19495835900306702
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 9,
+      "confidence": 0.1946638822555542
+    },
+    {
+      "subject": 23,
+      "predicate": "in",
+      "object": 22,
+      "confidence": 0.1942518800497055
+    },
+    {
+      "subject": 6,
+      "predicate": "in",
+      "object": 10,
+      "confidence": 0.19407662749290466
+    },
+    {
+      "subject": 3,
+      "predicate": "on",
+      "object": 15,
+      "confidence": 0.1928349733352661
+    },
+    {
+      "subject": 6,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.19280201196670532
+    },
+    {
+      "subject": 16,
+      "predicate": "behind",
+      "object": 5,
+      "confidence": 0.19247719645500183
+    },
+    {
+      "subject": 12,
+      "predicate": "has",
+      "object": 16,
+      "confidence": 0.19244062900543213
+    },
+    {
+      "subject": 22,
+      "predicate": "in",
+      "object": 20,
+      "confidence": 0.1922723352909088
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 14,
+      "confidence": 0.19127735495567322
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 0,
+      "confidence": 0.1912756860256195
+    },
+    {
+      "subject": 14,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.19098414480686188
+    },
+    {
+      "subject": 8,
+      "predicate": "in",
+      "object": 14,
+      "confidence": 0.1904648393392563
+    },
+    {
+      "subject": 1,
+      "predicate": "holding",
+      "object": 22,
+      "confidence": 0.18995772302150726
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 12,
+      "confidence": 0.18825389444828033
+    },
+    {
+      "subject": 13,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.18798822164535522
+    },
+    {
+      "subject": 9,
+      "predicate": "sitting in",
+      "object": 16,
+      "confidence": 0.18695896863937378
+    },
+    {
+      "subject": 5,
+      "predicate": "using",
+      "object": 11,
+      "confidence": 0.18670694530010223
+    },
+    {
+      "subject": 5,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.1851283311843872
+    },
+    {
+      "subject": 12,
+      "predicate": "next to",
+      "object": 18,
+      "confidence": 0.18374791741371155
+    },
+    {
+      "subject": 3,
+      "predicate": "sitting in",
+      "object": 16,
+      "confidence": 0.18342292308807373
+    },
+    {
+      "subject": 3,
+      "predicate": "in",
+      "object": 10,
+      "confidence": 0.18325118720531464
+    },
+    {
+      "subject": 3,
+      "predicate": "holding",
+      "object": 15,
+      "confidence": 0.18220649659633636
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 20,
+      "confidence": 0.18145103752613068
+    },
+    {
+      "subject": 16,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.18141183257102966
+    },
+    {
+      "subject": 4,
+      "predicate": "holding",
+      "object": 22,
+      "confidence": 0.18008822202682495
+    },
+    {
+      "subject": 5,
+      "predicate": "holding",
+      "object": 19,
+      "confidence": 0.17863990366458893
+    },
+    {
+      "subject": 9,
+      "predicate": "sitting in",
+      "object": 10,
+      "confidence": 0.17800593376159668
+    },
+    {
+      "subject": 5,
+      "predicate": "sitting in",
+      "object": 12,
+      "confidence": 0.17766742408275604
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 1,
+      "confidence": 0.17647263407707214
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 6,
+      "confidence": 0.17637039721012115
+    },
+    {
+      "subject": 9,
+      "predicate": "sitting in",
+      "object": 12,
+      "confidence": 0.17594069242477417
+    },
+    {
+      "subject": 1,
+      "predicate": "sitting on",
+      "object": 10,
+      "confidence": 0.17361152172088623
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 7,
+      "confidence": 0.17271697521209717
+    },
+    {
+      "subject": 3,
+      "predicate": "looking at",
+      "object": 11,
+      "confidence": 0.17228415608406067
+    },
+    {
+      "subject": 23,
+      "predicate": "in",
+      "object": 7,
+      "confidence": 0.17171435058116913
+    },
+    {
+      "subject": 9,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.1711181104183197
+    },
+    {
+      "subject": 0,
+      "predicate": "sitting on",
+      "object": 21,
+      "confidence": 0.1705620437860489
+    },
+    {
+      "subject": 5,
+      "predicate": "in",
+      "object": 10,
+      "confidence": 0.17018193006515503
+    },
+    {
+      "subject": 6,
+      "predicate": "holding",
+      "object": 22,
+      "confidence": 0.16867341101169586
+    },
+    {
+      "subject": 9,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.16776716709136963
+    },
+    {
+      "subject": 16,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.16745911538600922
+    },
+    {
+      "subject": 14,
+      "predicate": "has",
+      "object": 7,
+      "confidence": 0.1671237051486969
+    },
+    {
+      "subject": 3,
+      "predicate": "sitting on",
+      "object": 10,
+      "confidence": 0.16705670952796936
+    },
+    {
+      "subject": 15,
+      "predicate": "on",
+      "object": 16,
+      "confidence": 0.16612496972084045
+    },
+    {
+      "subject": 6,
+      "predicate": "on",
+      "object": 16,
+      "confidence": 0.16599760949611664
+    },
+    {
+      "subject": 3,
+      "predicate": "in",
+      "object": 12,
+      "confidence": 0.16554498672485352
+    },
+    {
+      "subject": 5,
+      "predicate": "looking at",
+      "object": 17,
+      "confidence": 0.16430243849754333
+    },
+    {
+      "subject": 8,
+      "predicate": "in",
+      "object": 20,
+      "confidence": 0.16378097236156464
+    },
+    {
+      "subject": 0,
+      "predicate": "holding",
+      "object": 7,
+      "confidence": 0.16346563398838043
+    },
+    {
+      "subject": 4,
+      "predicate": "sitting on",
+      "object": 10,
+      "confidence": 0.16318504512310028
+    },
+    {
+      "subject": 3,
+      "predicate": "looking at",
+      "object": 17,
+      "confidence": 0.1618289202451706
+    },
+    {
+      "subject": 2,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.16087979078292847
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 8,
+      "confidence": 0.16060903668403625
+    },
+    {
+      "subject": 0,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.16024699807167053
+    },
+    {
+      "subject": 3,
+      "predicate": "holding",
+      "object": 22,
+      "confidence": 0.16001632809638977
+    },
+    {
+      "subject": 5,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.15999849140644073
+    },
+    {
+      "subject": 13,
+      "predicate": "next to",
+      "object": 18,
+      "confidence": 0.15849748253822327
+    },
+    {
+      "subject": 3,
+      "predicate": "holding",
+      "object": 14,
+      "confidence": 0.15583638846874237
+    },
+    {
+      "subject": 2,
+      "predicate": "sitting on",
+      "object": 10,
+      "confidence": 0.15554141998291016
+    },
+    {
+      "subject": 23,
+      "predicate": "in",
+      "object": 20,
+      "confidence": 0.15527495741844177
+    },
+    {
+      "subject": 8,
+      "predicate": "in",
+      "object": 22,
+      "confidence": 0.15513241291046143
+    },
+    {
+      "subject": 3,
+      "predicate": "on",
+      "object": 16,
+      "confidence": 0.15411625802516937
+    },
+    {
+      "subject": 9,
+      "predicate": "on",
+      "object": 17,
+      "confidence": 0.15394580364227295
+    },
+    {
+      "subject": 1,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.15361237525939941
+    },
+    {
+      "subject": 6,
+      "predicate": "sitting on",
+      "object": 10,
+      "confidence": 0.1532258242368698
+    },
+    {
+      "subject": 4,
+      "predicate": "carrying",
+      "object": 7,
+      "confidence": 0.15289761126041412
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 6,
+      "confidence": 0.15267039835453033
+    },
+    {
+      "subject": 13,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.15234613418579102
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.1516549289226532
+    },
+    {
+      "subject": 6,
+      "predicate": "looking at",
+      "object": 17,
+      "confidence": 0.15146294236183167
+    },
+    {
+      "subject": 0,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.15145708620548248
+    },
+    {
+      "subject": 5,
+      "predicate": "on",
+      "object": 16,
+      "confidence": 0.15111780166625977
+    },
+    {
+      "subject": 10,
+      "predicate": "next to",
+      "object": 13,
+      "confidence": 0.15109555423259735
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 22,
+      "confidence": 0.15076206624507904
+    },
+    {
+      "subject": 5,
+      "predicate": "sitting in",
+      "object": 16,
+      "confidence": 0.15051183104515076
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 19,
+      "confidence": 0.15045695006847382
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 22,
+      "confidence": 0.14997610449790955
+    },
+    {
+      "subject": 18,
+      "predicate": "next to",
+      "object": 13,
+      "confidence": 0.14928540587425232
+    },
+    {
+      "subject": 9,
+      "predicate": "in",
+      "object": 14,
+      "confidence": 0.14601029455661774
+    },
+    {
+      "subject": 4,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.14443792402744293
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 20,
+      "confidence": 0.14374013245105743
+    },
+    {
+      "subject": 6,
+      "predicate": "sitting in",
+      "object": 12,
+      "confidence": 0.1436585783958435
+    },
+    {
+      "subject": 16,
+      "predicate": "on",
+      "object": 17,
+      "confidence": 0.1431528478860855
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 9,
+      "confidence": 0.14261643588542938
+    },
+    {
+      "subject": 0,
+      "predicate": "sitting on",
+      "object": 10,
+      "confidence": 0.14155596494674683
+    },
+    {
+      "subject": 8,
+      "predicate": "in",
+      "object": 23,
+      "confidence": 0.1409495621919632
+    },
+    {
+      "subject": 20,
+      "predicate": "of",
+      "object": 1,
+      "confidence": 0.14066456258296967
+    },
+    {
+      "subject": 13,
+      "predicate": "next to",
+      "object": 10,
+      "confidence": 0.14060916006565094
+    },
+    {
+      "subject": 10,
+      "predicate": "next to",
+      "object": 21,
+      "confidence": 0.1406083106994629
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.14012496173381805
+    },
+    {
+      "subject": 9,
+      "predicate": "holding",
+      "object": 22,
+      "confidence": 0.13966818153858185
+    },
+    {
+      "subject": 6,
+      "predicate": "reading",
+      "object": 19,
+      "confidence": 0.13912414014339447
+    },
+    {
+      "subject": 6,
+      "predicate": "in",
+      "object": 14,
+      "confidence": 0.1389646977186203
+    },
+    {
+      "subject": 1,
+      "predicate": "sitting on",
+      "object": 21,
+      "confidence": 0.13893748819828033
+    },
+    {
+      "subject": 1,
+      "predicate": "carrying",
+      "object": 7,
+      "confidence": 0.13869158923625946
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 17,
+      "confidence": 0.13859815895557404
+    },
+    {
+      "subject": 5,
+      "predicate": "holding",
+      "object": 22,
+      "confidence": 0.1370869129896164
+    },
+    {
+      "subject": 16,
+      "predicate": "has",
+      "object": 17,
+      "confidence": 0.1367630660533905
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 2,
+      "confidence": 0.1339239776134491
+    },
+    {
+      "subject": 10,
+      "predicate": "has",
+      "object": 7,
+      "confidence": 0.13373152911663055
+    },
+    {
+      "subject": 6,
+      "predicate": "on",
+      "object": 17,
+      "confidence": 0.13285496830940247
+    },
+    {
+      "subject": 1,
+      "predicate": "holding",
+      "object": 14,
+      "confidence": 0.13280361890792847
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 4,
+      "confidence": 0.13228249549865723
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 23,
+      "confidence": 0.1320289820432663
+    },
+    {
+      "subject": 13,
+      "predicate": "with",
+      "object": 17,
+      "confidence": 0.13118883967399597
+    },
+    {
+      "subject": 2,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.13063569366931915
+    },
+    {
+      "subject": 0,
+      "predicate": "using",
+      "object": 11,
+      "confidence": 0.12944675981998444
+    },
+    {
+      "subject": 4,
+      "predicate": "holding",
+      "object": 14,
+      "confidence": 0.1294245421886444
+    },
+    {
+      "subject": 0,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.1291377991437912
+    },
+    {
+      "subject": 22,
+      "predicate": "next to",
+      "object": 11,
+      "confidence": 0.12854284048080444
+    },
+    {
+      "subject": 18,
+      "predicate": "next to",
+      "object": 21,
+      "confidence": 0.12842519581317902
+    },
+    {
+      "subject": 2,
+      "predicate": "sitting on",
+      "object": 21,
+      "confidence": 0.12767831981182098
+    },
+    {
+      "subject": 14,
+      "predicate": "with",
+      "object": 7,
+      "confidence": 0.12692195177078247
+    },
+    {
+      "subject": 4,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.12655119597911835
+    },
+    {
+      "subject": 6,
+      "predicate": "using",
+      "object": 11,
+      "confidence": 0.12642760574817657
+    },
+    {
+      "subject": 22,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.12630578875541687
+    },
+    {
+      "subject": 4,
+      "predicate": "carrying",
+      "object": 23,
+      "confidence": 0.1257646232843399
+    },
+    {
+      "subject": 8,
+      "predicate": "in",
+      "object": 7,
+      "confidence": 0.12566804885864258
+    },
+    {
+      "subject": 16,
+      "predicate": "behind",
+      "object": 18,
+      "confidence": 0.1254252791404724
+    },
+    {
+      "subject": 20,
+      "predicate": "on",
+      "object": 8,
+      "confidence": 0.12538030743598938
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 11,
+      "confidence": 0.12529893219470978
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 23,
+      "confidence": 0.1249939501285553
+    },
+    {
+      "subject": 14,
+      "predicate": "on",
+      "object": 19,
+      "confidence": 0.12439817935228348
+    },
+    {
+      "subject": 1,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.124289371073246
+    },
+    {
+      "subject": 6,
+      "predicate": "using",
+      "object": 17,
+      "confidence": 0.12414004653692245
+    },
+    {
+      "subject": 20,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.12406524270772934
+    },
+    {
+      "subject": 14,
+      "predicate": "has",
+      "object": 19,
+      "confidence": 0.12321031838655472
+    },
+    {
+      "subject": 14,
+      "predicate": "on",
+      "object": 22,
+      "confidence": 0.12230496853590012
+    },
+    {
+      "subject": 5,
+      "predicate": "on",
+      "object": 17,
+      "confidence": 0.12099116295576096
+    },
+    {
+      "subject": 1,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.12060046195983887
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 11,
+      "confidence": 0.12020285427570343
+    },
+    {
+      "subject": 11,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.12007366120815277
+    },
+    {
+      "subject": 1,
+      "predicate": "carrying",
+      "object": 23,
+      "confidence": 0.11991535127162933
+    },
+    {
+      "subject": 4,
+      "predicate": "wearing",
+      "object": 8,
+      "confidence": 0.11934493482112885
+    },
+    {
+      "subject": 14,
+      "predicate": "on",
+      "object": 8,
+      "confidence": 0.11922507733106613
+    },
+    {
+      "subject": 14,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.11920871585607529
+    },
+    {
+      "subject": 4,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.1188846230506897
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 20,
+      "confidence": 0.11868426948785782
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 9,
+      "confidence": 0.11851207911968231
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 1,
+      "confidence": 0.11818336695432663
+    },
+    {
+      "subject": 15,
+      "predicate": "on",
+      "object": 17,
+      "confidence": 0.11817719787359238
+    },
+    {
+      "subject": 2,
+      "predicate": "holding",
+      "object": 22,
+      "confidence": 0.11782679706811905
+    },
+    {
+      "subject": 20,
+      "predicate": "next to",
+      "object": 14,
+      "confidence": 0.11593711376190186
+    },
+    {
+      "subject": 0,
+      "predicate": "carrying",
+      "object": 8,
+      "confidence": 0.11563277989625931
+    },
+    {
+      "subject": 10,
+      "predicate": "next to",
+      "object": 12,
+      "confidence": 0.11490362137556076
+    },
+    {
+      "subject": 2,
+      "predicate": "carrying",
+      "object": 7,
+      "confidence": 0.11469428241252899
+    },
+    {
+      "subject": 9,
+      "predicate": "reading",
+      "object": 19,
+      "confidence": 0.11439221352338791
+    },
+    {
+      "subject": 11,
+      "predicate": "on",
+      "object": 16,
+      "confidence": 0.11437760293483734
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 7,
+      "confidence": 0.1138400286436081
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 23,
+      "confidence": 0.11376728862524033
+    },
+    {
+      "subject": 3,
+      "predicate": "on",
+      "object": 17,
+      "confidence": 0.11343090981245041
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 9,
+      "confidence": 0.11304386705160141
+    },
+    {
+      "subject": 1,
+      "predicate": "in",
+      "object": 20,
+      "confidence": 0.11296563595533371
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 0,
+      "confidence": 0.11263741552829742
+    },
+    {
+      "subject": 13,
+      "predicate": "has",
+      "object": 15,
+      "confidence": 0.11256571859121323
+    },
+    {
+      "subject": 5,
+      "predicate": "holding",
+      "object": 8,
+      "confidence": 0.11245080828666687
+    },
+    {
+      "subject": 16,
+      "predicate": "next to",
+      "object": 11,
+      "confidence": 0.11220953613519669
+    },
+    {
+      "subject": 0,
+      "predicate": "has",
+      "object": 19,
+      "confidence": 0.11217810958623886
+    },
+    {
+      "subject": 14,
+      "predicate": "next to",
+      "object": 11,
+      "confidence": 0.11193916201591492
+    },
+    {
+      "subject": 0,
+      "predicate": "looking at",
+      "object": 11,
+      "confidence": 0.1119178831577301
+    },
+    {
+      "subject": 2,
+      "predicate": "carrying",
+      "object": 8,
+      "confidence": 0.11189538240432739
+    },
+    {
+      "subject": 1,
+      "predicate": "reading",
+      "object": 19,
+      "confidence": 0.1114870086312294
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 6,
+      "confidence": 0.11107043921947479
+    },
+    {
+      "subject": 6,
+      "predicate": "carrying",
+      "object": 23,
+      "confidence": 0.10972695052623749
+    },
+    {
+      "subject": 4,
+      "predicate": "has",
+      "object": 7,
+      "confidence": 0.1096586212515831
+    },
+    {
+      "subject": 13,
+      "predicate": "has",
+      "object": 12,
+      "confidence": 0.109047070145607
+    },
+    {
+      "subject": 13,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.10878641158342361
+    },
+    {
+      "subject": 3,
+      "predicate": "carrying",
+      "object": 7,
+      "confidence": 0.10858653485774994
+    },
+    {
+      "subject": 2,
+      "predicate": "carrying",
+      "object": 23,
+      "confidence": 0.1080162450671196
+    },
+    {
+      "subject": 14,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.10761191695928574
+    },
+    {
+      "subject": 3,
+      "predicate": "has",
+      "object": 14,
+      "confidence": 0.10752640664577484
+    },
+    {
+      "subject": 0,
+      "predicate": "has",
+      "object": 8,
+      "confidence": 0.10749020427465439
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.10740074515342712
+    },
+    {
+      "subject": 3,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.10716498643159866
+    },
+    {
+      "subject": 0,
+      "predicate": "wearing",
+      "object": 7,
+      "confidence": 0.10681349784135818
+    },
+    {
+      "subject": 3,
+      "predicate": "working on",
+      "object": 11,
+      "confidence": 0.10665518790483475
+    },
+    {
+      "subject": 1,
+      "predicate": "has",
+      "object": 7,
+      "confidence": 0.10665007680654526
+    },
+    {
+      "subject": 2,
+      "predicate": "has",
+      "object": 19,
+      "confidence": 0.10631584376096725
+    },
+    {
+      "subject": 14,
+      "predicate": "in",
+      "object": 23,
+      "confidence": 0.10601584613323212
+    },
+    {
+      "subject": 1,
+      "predicate": "looking at",
+      "object": 11,
+      "confidence": 0.10585454106330872
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 1,
+      "confidence": 0.10568762570619583
+    },
+    {
+      "subject": 5,
+      "predicate": "holding",
+      "object": 7,
+      "confidence": 0.10556798428297043
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 3,
+      "confidence": 0.10555673390626907
+    },
+    {
+      "subject": 1,
+      "predicate": "has",
+      "object": 8,
+      "confidence": 0.10538832098245621
+    },
+    {
+      "subject": 15,
+      "predicate": "on",
+      "object": 5,
+      "confidence": 0.10523421317338943
+    },
+    {
+      "subject": 2,
+      "predicate": "has",
+      "object": 8,
+      "confidence": 0.10478195548057556
+    },
+    {
+      "subject": 3,
+      "predicate": "reading",
+      "object": 19,
+      "confidence": 0.10436263680458069
+    },
+    {
+      "subject": 2,
+      "predicate": "has",
+      "object": 7,
+      "confidence": 0.10435781627893448
+    },
+    {
+      "subject": 6,
+      "predicate": "looking at",
+      "object": 11,
+      "confidence": 0.10434965789318085
+    },
+    {
+      "subject": 3,
+      "predicate": "carrying",
+      "object": 23,
+      "confidence": 0.10387658327817917
+    },
+    {
+      "subject": 4,
+      "predicate": "has",
+      "object": 8,
+      "confidence": 0.10380368679761887
+    },
+    {
+      "subject": 14,
+      "predicate": "has",
+      "object": 23,
+      "confidence": 0.10377798229455948
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 7,
+      "confidence": 0.10360710322856903
+    },
+    {
+      "subject": 18,
+      "predicate": "next to",
+      "object": 12,
+      "confidence": 0.10354279726743698
+    },
+    {
+      "subject": 7,
+      "predicate": "of",
+      "object": 0,
+      "confidence": 0.10302508622407913
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 1,
+      "confidence": 0.10282830148935318
+    },
+    {
+      "subject": 1,
+      "predicate": "carrying",
+      "object": 8,
+      "confidence": 0.10266933590173721
+    },
+    {
+      "subject": 6,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.1017962098121643
+    },
+    {
+      "subject": 9,
+      "predicate": "looking at",
+      "object": 17,
+      "confidence": 0.10166675597429276
+    },
+    {
+      "subject": 20,
+      "predicate": "has",
+      "object": 19,
+      "confidence": 0.10166040062904358
+    },
+    {
+      "subject": 4,
+      "predicate": "sitting on",
+      "object": 21,
+      "confidence": 0.10144712030887604
+    },
+    {
+      "subject": 4,
+      "predicate": "has",
+      "object": 19,
+      "confidence": 0.10091155767440796
+    },
+    {
+      "subject": 0,
+      "predicate": "looking at",
+      "object": 17,
+      "confidence": 0.10070966929197311
+    },
+    {
+      "subject": 5,
+      "predicate": "working on",
+      "object": 11,
+      "confidence": 0.10044396668672562
+    },
+    {
+      "subject": 6,
+      "predicate": "on",
+      "object": 15,
+      "confidence": 0.10044261068105698
+    },
+    {
+      "subject": 16,
+      "predicate": "next to",
+      "object": 18,
+      "confidence": 0.1001366674900055
+    },
+    {
+      "subject": 0,
+      "predicate": "wearing",
+      "object": 22,
+      "confidence": 0.10005566477775574
+    },
+    {
+      "subject": 11,
+      "predicate": "has",
+      "object": 9,
+      "confidence": 0.09997145086526871
+    },
+    {
+      "subject": 5,
+      "predicate": "holding",
+      "object": 14,
+      "confidence": 0.09953933209180832
+    },
+    {
+      "subject": 2,
+      "predicate": "has",
+      "object": 23,
+      "confidence": 0.09950403869152069
+    },
+    {
+      "subject": 23,
+      "predicate": "of",
+      "object": 2,
+      "confidence": 0.09888718277215958
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 6,
+      "confidence": 0.09809748828411102
+    },
+    {
+      "subject": 0,
+      "predicate": "on",
+      "object": 17,
+      "confidence": 0.09765736758708954
+    },
+    {
+      "subject": 12,
+      "predicate": "has",
+      "object": 15,
+      "confidence": 0.09747429937124252
+    },
+    {
+      "subject": 16,
+      "predicate": "behind",
+      "object": 11,
+      "confidence": 0.09745915234088898
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 2,
+      "confidence": 0.09715430438518524
+    },
+    {
+      "subject": 16,
+      "predicate": "behind",
+      "object": 13,
+      "confidence": 0.09687415510416031
+    },
+    {
+      "subject": 9,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.09674245864152908
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 7,
+      "confidence": 0.09654675424098969
+    },
+    {
+      "subject": 20,
+      "predicate": "next to",
+      "object": 11,
+      "confidence": 0.09633110463619232
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 4,
+      "confidence": 0.09597806632518768
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 3,
+      "confidence": 0.09585938602685928
+    },
+    {
+      "subject": 20,
+      "predicate": "of",
+      "object": 4,
+      "confidence": 0.09582159668207169
+    },
+    {
+      "subject": 22,
+      "predicate": "of",
+      "object": 19,
+      "confidence": 0.09569255262613297
+    },
+    {
+      "subject": 12,
+      "predicate": "near",
+      "object": 18,
+      "confidence": 0.09538153558969498
+    },
+    {
+      "subject": 18,
+      "predicate": "near",
+      "object": 13,
+      "confidence": 0.09502896666526794
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 8,
+      "confidence": 0.09498327970504761
+    },
+    {
+      "subject": 10,
+      "predicate": "near",
+      "object": 13,
+      "confidence": 0.09482898563146591
+    },
+    {
+      "subject": 11,
+      "predicate": "has",
+      "object": 7,
+      "confidence": 0.0948103591799736
+    },
+    {
+      "subject": 2,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.0947827622294426
+    },
+    {
+      "subject": 13,
+      "predicate": "behind",
+      "object": 18,
+      "confidence": 0.09466927498579025
+    },
+    {
+      "subject": 10,
+      "predicate": "of",
+      "object": 18,
+      "confidence": 0.09420276433229446
+    },
+    {
+      "subject": 13,
+      "predicate": "with",
+      "object": 16,
+      "confidence": 0.09414131939411163
+    },
+    {
+      "subject": 6,
+      "predicate": "carrying",
+      "object": 8,
+      "confidence": 0.09400998800992966
+    },
+    {
+      "subject": 8,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.09349332749843597
+    },
+    {
+      "subject": 8,
+      "predicate": "of",
+      "object": 19,
+      "confidence": 0.09345181286334991
+    },
+    {
+      "subject": 23,
+      "predicate": "of",
+      "object": 0,
+      "confidence": 0.09330201894044876
+    },
+    {
+      "subject": 20,
+      "predicate": "behind",
+      "object": 6,
+      "confidence": 0.09301844239234924
+    },
+    {
+      "subject": 23,
+      "predicate": "of",
+      "object": 19,
+      "confidence": 0.09250614792108536
+    },
+    {
+      "subject": 8,
+      "predicate": "of",
+      "object": 2,
+      "confidence": 0.09238997101783752
+    },
+    {
+      "subject": 10,
+      "predicate": "with",
+      "object": 14,
+      "confidence": 0.0923796147108078
+    },
+    {
+      "subject": 5,
+      "predicate": "has",
+      "object": 15,
+      "confidence": 0.09205339848995209
+    },
+    {
+      "subject": 12,
+      "predicate": "with",
+      "object": 17,
+      "confidence": 0.09185519814491272
+    },
+    {
+      "subject": 1,
+      "predicate": "carrying",
+      "object": 22,
+      "confidence": 0.09171987324953079
+    },
+    {
+      "subject": 15,
+      "predicate": "on",
+      "object": 18,
+      "confidence": 0.09165298938751221
+    },
+    {
+      "subject": 14,
+      "predicate": "next to",
+      "object": 21,
+      "confidence": 0.09157886356115341
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 0,
+      "confidence": 0.09152986854314804
+    },
+    {
+      "subject": 4,
+      "predicate": "looking at",
+      "object": 11,
+      "confidence": 0.09145272523164749
+    },
+    {
+      "subject": 20,
+      "predicate": "in",
+      "object": 8,
+      "confidence": 0.0912858173251152
+    },
+    {
+      "subject": 14,
+      "predicate": "in",
+      "object": 8,
+      "confidence": 0.0911124050617218
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 14,
+      "confidence": 0.0909065380692482
+    },
+    {
+      "subject": 6,
+      "predicate": "has",
+      "object": 7,
+      "confidence": 0.09074722975492477
+    },
+    {
+      "subject": 2,
+      "predicate": "carrying",
+      "object": 19,
+      "confidence": 0.09059926867485046
+    },
+    {
+      "subject": 3,
+      "predicate": "carrying",
+      "object": 8,
+      "confidence": 0.0903736799955368
+    },
+    {
+      "subject": 1,
+      "predicate": "has",
+      "object": 14,
+      "confidence": 0.09037019312381744
+    },
+    {
+      "subject": 2,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.09024251252412796
+    },
+    {
+      "subject": 4,
+      "predicate": "has",
+      "object": 14,
+      "confidence": 0.08994197845458984
+    },
+    {
+      "subject": 4,
+      "predicate": "carrying",
+      "object": 19,
+      "confidence": 0.08906260132789612
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 19,
+      "confidence": 0.0888814628124237
+    },
+    {
+      "subject": 18,
+      "predicate": "on",
+      "object": 21,
+      "confidence": 0.08857052028179169
+    },
+    {
+      "subject": 0,
+      "predicate": "has",
+      "object": 23,
+      "confidence": 0.08850089460611343
+    },
+    {
+      "subject": 9,
+      "predicate": "carrying",
+      "object": 23,
+      "confidence": 0.08847334235906601
+    },
+    {
+      "subject": 11,
+      "predicate": "on top of",
+      "object": 18,
+      "confidence": 0.08840276300907135
+    },
+    {
+      "subject": 22,
+      "predicate": "of",
+      "object": 0,
+      "confidence": 0.08812232315540314
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 2,
+      "confidence": 0.08772826194763184
+    },
+    {
+      "subject": 2,
+      "predicate": "holding",
+      "object": 20,
+      "confidence": 0.08759085834026337
+    },
+    {
+      "subject": 11,
+      "predicate": "on top of",
+      "object": 21,
+      "confidence": 0.08752796798944473
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 3,
+      "confidence": 0.08730298280715942
+    },
+    {
+      "subject": 12,
+      "predicate": "near",
+      "object": 10,
+      "confidence": 0.08708026260137558
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 4,
+      "confidence": 0.08674384653568268
+    },
+    {
+      "subject": 9,
+      "predicate": "using",
+      "object": 11,
+      "confidence": 0.08656741678714752
+    },
+    {
+      "subject": 21,
+      "predicate": "with",
+      "object": 16,
+      "confidence": 0.08610055595636368
+    },
+    {
+      "subject": 17,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.08601397275924683
+    },
+    {
+      "subject": 21,
+      "predicate": "behind",
+      "object": 18,
+      "confidence": 0.08591464161872864
+    },
+    {
+      "subject": 7,
+      "predicate": "of",
+      "object": 2,
+      "confidence": 0.08579538762569427
+    },
+    {
+      "subject": 16,
+      "predicate": "behind",
+      "object": 21,
+      "confidence": 0.08554103225469589
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 3,
+      "confidence": 0.08542399108409882
+    },
+    {
+      "subject": 14,
+      "predicate": "next to",
+      "object": 13,
+      "confidence": 0.08532720059156418
+    },
+    {
+      "subject": 2,
+      "predicate": "looking at",
+      "object": 11,
+      "confidence": 0.08522262424230576
+    },
+    {
+      "subject": 10,
+      "predicate": "near",
+      "object": 21,
+      "confidence": 0.08489985018968582
+    },
+    {
+      "subject": 16,
+      "predicate": "next to",
+      "object": 10,
+      "confidence": 0.08457771688699722
+    },
+    {
+      "subject": 21,
+      "predicate": "next to",
+      "object": 18,
+      "confidence": 0.08454177528619766
+    },
+    {
+      "subject": 1,
+      "predicate": "sitting on",
+      "object": 13,
+      "confidence": 0.0836021676659584
+    },
+    {
+      "subject": 21,
+      "predicate": "with",
+      "object": 3,
+      "confidence": 0.08340898901224136
+    },
+    {
+      "subject": 21,
+      "predicate": "with",
+      "object": 17,
+      "confidence": 0.08320778608322144
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 11,
+      "confidence": 0.08261720836162567
+    },
+    {
+      "subject": 14,
+      "predicate": "behind",
+      "object": 4,
+      "confidence": 0.08257213234901428
+    },
+    {
+      "subject": 17,
+      "predicate": "next to",
+      "object": 3,
+      "confidence": 0.0824427604675293
+    },
+    {
+      "subject": 17,
+      "predicate": "on top of",
+      "object": 21,
+      "confidence": 0.08239126205444336
+    },
+    {
+      "subject": 9,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.08234146982431412
+    },
+    {
+      "subject": 23,
+      "predicate": "of",
+      "object": 4,
+      "confidence": 0.08230923861265182
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 6,
+      "confidence": 0.08151479810476303
+    },
+    {
+      "subject": 1,
+      "predicate": "has",
+      "object": 19,
+      "confidence": 0.08130612224340439
+    },
+    {
+      "subject": 15,
+      "predicate": "in",
+      "object": 12,
+      "confidence": 0.08110136538743973
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 6,
+      "confidence": 0.08083979785442352
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 0,
+      "confidence": 0.08051767200231552
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 2,
+      "confidence": 0.08034754544496536
+    },
+    {
+      "subject": 2,
+      "predicate": "holding",
+      "object": 14,
+      "confidence": 0.08023418486118317
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 3,
+      "confidence": 0.08023276925086975
+    },
+    {
+      "subject": 10,
+      "predicate": "with",
+      "object": 22,
+      "confidence": 0.07987772673368454
+    },
+    {
+      "subject": 14,
+      "predicate": "with",
+      "object": 20,
+      "confidence": 0.07948451489210129
+    },
+    {
+      "subject": 0,
+      "predicate": "sitting on",
+      "object": 12,
+      "confidence": 0.07913417369127274
+    },
+    {
+      "subject": 6,
+      "predicate": "holding",
+      "object": 14,
+      "confidence": 0.07856276631355286
+    },
+    {
+      "subject": 14,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.07849660515785217
+    },
+    {
+      "subject": 14,
+      "predicate": "next to",
+      "object": 3,
+      "confidence": 0.07828136533498764
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 4,
+      "confidence": 0.07827069610357285
+    },
+    {
+      "subject": 7,
+      "predicate": "in",
+      "object": 19,
+      "confidence": 0.07825074344873428
+    },
+    {
+      "subject": 14,
+      "predicate": "has",
+      "object": 20,
+      "confidence": 0.0780591070652008
+    },
+    {
+      "subject": 20,
+      "predicate": "with",
+      "object": 19,
+      "confidence": 0.0779765322804451
+    },
+    {
+      "subject": 14,
+      "predicate": "behind",
+      "object": 2,
+      "confidence": 0.07796870917081833
+    },
+    {
+      "subject": 12,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.07795640826225281
+    },
+    {
+      "subject": 16,
+      "predicate": "behind",
+      "object": 6,
+      "confidence": 0.07785464823246002
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 22,
+      "confidence": 0.07757030427455902
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 9,
+      "confidence": 0.07724246382713318
+    },
+    {
+      "subject": 16,
+      "predicate": "behind",
+      "object": 10,
+      "confidence": 0.07719652354717255
+    },
+    {
+      "subject": 0,
+      "predicate": "holding",
+      "object": 20,
+      "confidence": 0.07712496817111969
+    },
+    {
+      "subject": 13,
+      "predicate": "has",
+      "object": 5,
+      "confidence": 0.07705066353082657
+    },
+    {
+      "subject": 1,
+      "predicate": "looking at",
+      "object": 17,
+      "confidence": 0.0769786685705185
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 5,
+      "confidence": 0.076975978910923
+    },
+    {
+      "subject": 20,
+      "predicate": "on",
+      "object": 4,
+      "confidence": 0.07668091356754303
+    },
+    {
+      "subject": 8,
+      "predicate": "of",
+      "object": 4,
+      "confidence": 0.07662950456142426
+    },
+    {
+      "subject": 10,
+      "predicate": "has",
+      "object": 19,
+      "confidence": 0.0765257477760315
+    },
+    {
+      "subject": 20,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.07644299417734146
+    },
+    {
+      "subject": 12,
+      "predicate": "of",
+      "object": 13,
+      "confidence": 0.07607901096343994
+    },
+    {
+      "subject": 20,
+      "predicate": "next to",
+      "object": 22,
+      "confidence": 0.07565117627382278
+    },
+    {
+      "subject": 0,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.07544729113578796
+    },
+    {
+      "subject": 0,
+      "predicate": "sitting on",
+      "object": 13,
+      "confidence": 0.0750911757349968
+    },
+    {
+      "subject": 17,
+      "predicate": "behind",
+      "object": 5,
+      "confidence": 0.07455745339393616
+    },
+    {
+      "subject": 18,
+      "predicate": "of",
+      "object": 10,
+      "confidence": 0.07451628893613815
+    },
+    {
+      "subject": 9,
+      "predicate": "holding",
+      "object": 14,
+      "confidence": 0.07422575354576111
+    },
+    {
+      "subject": 8,
+      "predicate": "of",
+      "object": 0,
+      "confidence": 0.07419296354055405
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 13,
+      "confidence": 0.07413998991250992
+    },
+    {
+      "subject": 14,
+      "predicate": "behind",
+      "object": 1,
+      "confidence": 0.07381293177604675
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 14,
+      "confidence": 0.07380129396915436
+    },
+    {
+      "subject": 21,
+      "predicate": "next to",
+      "object": 10,
+      "confidence": 0.07378089427947998
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 23,
+      "confidence": 0.07362708449363708
+    },
+    {
+      "subject": 9,
+      "predicate": "has",
+      "object": 8,
+      "confidence": 0.07351481169462204
+    },
+    {
+      "subject": 20,
+      "predicate": "next to",
+      "object": 21,
+      "confidence": 0.07337137311697006
+    },
+    {
+      "subject": 23,
+      "predicate": "of",
+      "object": 1,
+      "confidence": 0.07332821935415268
+    },
+    {
+      "subject": 2,
+      "predicate": "has",
+      "object": 14,
+      "confidence": 0.07303532212972641
+    },
+    {
+      "subject": 9,
+      "predicate": "has",
+      "object": 7,
+      "confidence": 0.07296306639909744
+    },
+    {
+      "subject": 17,
+      "predicate": "on",
+      "object": 15,
+      "confidence": 0.07287433743476868
+    },
+    {
+      "subject": 20,
+      "predicate": "on",
+      "object": 1,
+      "confidence": 0.07282152026891708
+    },
+    {
+      "subject": 20,
+      "predicate": "behind",
+      "object": 2,
+      "confidence": 0.0725550428032875
+    },
+    {
+      "subject": 17,
+      "predicate": "on top of",
+      "object": 13,
+      "confidence": 0.0724480003118515
+    },
+    {
+      "subject": 16,
+      "predicate": "behind",
+      "object": 12,
+      "confidence": 0.07243773341178894
+    },
+    {
+      "subject": 11,
+      "predicate": "has",
+      "object": 14,
+      "confidence": 0.07241498678922653
+    },
+    {
+      "subject": 9,
+      "predicate": "looking at",
+      "object": 11,
+      "confidence": 0.07241261005401611
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 7,
+      "confidence": 0.07224955409765244
+    },
+    {
+      "subject": 12,
+      "predicate": "next to",
+      "object": 11,
+      "confidence": 0.07168836146593094
+    },
+    {
+      "subject": 22,
+      "predicate": "of",
+      "object": 2,
+      "confidence": 0.07154880464076996
+    },
+    {
+      "subject": 7,
+      "predicate": "held by",
+      "object": 4,
+      "confidence": 0.07153817266225815
+    },
+    {
+      "subject": 18,
+      "predicate": "behind",
+      "object": 12,
+      "confidence": 0.07118801027536392
+    },
+    {
+      "subject": 1,
+      "predicate": "on",
+      "object": 20,
+      "confidence": 0.0711539089679718
+    },
+    {
+      "subject": 2,
+      "predicate": "on",
+      "object": 17,
+      "confidence": 0.07110932469367981
+    },
+    {
+      "subject": 20,
+      "predicate": "of",
+      "object": 2,
+      "confidence": 0.07108752429485321
+    },
+    {
+      "subject": 17,
+      "predicate": "behind",
+      "object": 6,
+      "confidence": 0.07082198560237885
+    },
+    {
+      "subject": 11,
+      "predicate": "next to",
+      "object": 3,
+      "confidence": 0.07068274915218353
+    },
+    {
+      "subject": 16,
+      "predicate": "next to",
+      "object": 3,
+      "confidence": 0.0706714391708374
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 1,
+      "confidence": 0.0705779418349266
+    },
+    {
+      "subject": 20,
+      "predicate": "behind",
+      "object": 0,
+      "confidence": 0.0704081654548645
+    },
+    {
+      "subject": 13,
+      "predicate": "next to",
+      "object": 21,
+      "confidence": 0.07035645097494125
+    },
+    {
+      "subject": 16,
+      "predicate": "next to",
+      "object": 5,
+      "confidence": 0.07029327750205994
+    },
+    {
+      "subject": 7,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.07013529539108276
+    },
+    {
+      "subject": 19,
+      "predicate": "inside",
+      "object": 23,
+      "confidence": 0.07004429399967194
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.07001321762800217
+    },
+    {
+      "subject": 12,
+      "predicate": "with",
+      "object": 16,
+      "confidence": 0.06966323405504227
+    },
+    {
+      "subject": 14,
+      "predicate": "behind",
+      "object": 6,
+      "confidence": 0.06936167180538177
+    },
+    {
+      "subject": 17,
+      "predicate": "next to",
+      "object": 5,
+      "confidence": 0.06935456395149231
+    },
+    {
+      "subject": 2,
+      "predicate": "looking at",
+      "object": 17,
+      "confidence": 0.0692572221159935
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.06921866536140442
+    },
+    {
+      "subject": 2,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.06898540258407593
+    },
+    {
+      "subject": 11,
+      "predicate": "has",
+      "object": 8,
+      "confidence": 0.06878233700990677
+    },
+    {
+      "subject": 20,
+      "predicate": "behind",
+      "object": 11,
+      "confidence": 0.06868768483400345
+    },
+    {
+      "subject": 22,
+      "predicate": "on top of",
+      "object": 18,
+      "confidence": 0.06867040693759918
+    },
+    {
+      "subject": 20,
+      "predicate": "has",
+      "object": 23,
+      "confidence": 0.06837043166160583
+    },
+    {
+      "subject": 21,
+      "predicate": "with",
+      "object": 11,
+      "confidence": 0.0683128833770752
+    },
+    {
+      "subject": 21,
+      "predicate": "with",
+      "object": 12,
+      "confidence": 0.06783397495746613
+    },
+    {
+      "subject": 6,
+      "predicate": "wearing",
+      "object": 9,
+      "confidence": 0.06757468730211258
+    },
+    {
+      "subject": 5,
+      "predicate": "holding",
+      "object": 23,
+      "confidence": 0.06751563400030136
+    },
+    {
+      "subject": 9,
+      "predicate": "on",
+      "object": 15,
+      "confidence": 0.06710729748010635
+    },
+    {
+      "subject": 10,
+      "predicate": "near",
+      "object": 12,
+      "confidence": 0.06708583235740662
+    },
+    {
+      "subject": 18,
+      "predicate": "has",
+      "object": 9,
+      "confidence": 0.06677310913801193
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 0,
+      "confidence": 0.06642191857099533
+    },
+    {
+      "subject": 1,
+      "predicate": "on",
+      "object": 17,
+      "confidence": 0.06641921401023865
+    },
+    {
+      "subject": 22,
+      "predicate": "behind",
+      "object": 6,
+      "confidence": 0.06631232053041458
+    },
+    {
+      "subject": 11,
+      "predicate": "on",
+      "object": 17,
+      "confidence": 0.0661657527089119
+    },
+    {
+      "subject": 20,
+      "predicate": "next to",
+      "object": 10,
+      "confidence": 0.06608051061630249
+    },
+    {
+      "subject": 17,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.06604602187871933
+    },
+    {
+      "subject": 20,
+      "predicate": "behind",
+      "object": 18,
+      "confidence": 0.06534004956483841
+    },
+    {
+      "subject": 22,
+      "predicate": "behind",
+      "object": 4,
+      "confidence": 0.06507803499698639
+    },
+    {
+      "subject": 13,
+      "predicate": "with",
+      "object": 5,
+      "confidence": 0.06480997800827026
+    },
+    {
+      "subject": 4,
+      "predicate": "on",
+      "object": 12,
+      "confidence": 0.06471133977174759
+    },
+    {
+      "subject": 21,
+      "predicate": "behind",
+      "object": 10,
+      "confidence": 0.06456473469734192
+    },
+    {
+      "subject": 21,
+      "predicate": "with",
+      "object": 9,
+      "confidence": 0.06451916694641113
+    },
+    {
+      "subject": 4,
+      "predicate": "looking at",
+      "object": 17,
+      "confidence": 0.06442960351705551
+    },
+    {
+      "subject": 4,
+      "predicate": "in",
+      "object": 20,
+      "confidence": 0.06439150869846344
+    },
+    {
+      "subject": 21,
+      "predicate": "next to",
+      "object": 13,
+      "confidence": 0.06429386883974075
+    },
+    {
+      "subject": 10,
+      "predicate": "with",
+      "object": 7,
+      "confidence": 0.06410538405179977
+    },
+    {
+      "subject": 17,
+      "predicate": "next to",
+      "object": 6,
+      "confidence": 0.0639340728521347
+    },
+    {
+      "subject": 7,
+      "predicate": "on top of",
+      "object": 18,
+      "confidence": 0.06339675188064575
+    },
+    {
+      "subject": 6,
+      "predicate": "holding",
+      "object": 15,
+      "confidence": 0.06302967667579651
+    },
+    {
+      "subject": 0,
+      "predicate": "holding",
+      "object": 14,
+      "confidence": 0.06276723742485046
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 15,
+      "confidence": 0.06274311989545822
+    },
+    {
+      "subject": 13,
+      "predicate": "near",
+      "object": 10,
+      "confidence": 0.06272109597921371
+    },
+    {
+      "subject": 0,
+      "predicate": "on",
+      "object": 16,
+      "confidence": 0.0621502511203289
+    },
+    {
+      "subject": 12,
+      "predicate": "next to",
+      "object": 21,
+      "confidence": 0.061934709548950195
+    },
+    {
+      "subject": 4,
+      "predicate": "on",
+      "object": 17,
+      "confidence": 0.061704371124506
+    },
+    {
+      "subject": 16,
+      "predicate": "next to",
+      "object": 6,
+      "confidence": 0.0616217739880085
+    },
+    {
+      "subject": 4,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.06127922981977463
+    },
+    {
+      "subject": 5,
+      "predicate": "has",
+      "object": 22,
+      "confidence": 0.061016201972961426
+    },
+    {
+      "subject": 23,
+      "predicate": "on",
+      "object": 13,
+      "confidence": 0.06098930537700653
+    },
+    {
+      "subject": 22,
+      "predicate": "behind",
+      "object": 1,
+      "confidence": 0.06092964857816696
+    },
+    {
+      "subject": 17,
+      "predicate": "next to",
+      "object": 11,
+      "confidence": 0.06083478406071663
+    },
+    {
+      "subject": 15,
+      "predicate": "held by",
+      "object": 3,
+      "confidence": 0.060732197016477585
+    },
+    {
+      "subject": 11,
+      "predicate": "has",
+      "object": 19,
+      "confidence": 0.06055518984794617
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 11,
+      "confidence": 0.06026019901037216
+    },
+    {
+      "subject": 14,
+      "predicate": "behind",
+      "object": 0,
+      "confidence": 0.060236964374780655
+    },
+    {
+      "subject": 20,
+      "predicate": "in",
+      "object": 7,
+      "confidence": 0.060232724994421005
+    },
+    {
+      "subject": 11,
+      "predicate": "on top of",
+      "object": 13,
+      "confidence": 0.06014147400856018
+    },
+    {
+      "subject": 1,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.060061223804950714
+    },
+    {
+      "subject": 10,
+      "predicate": "has",
+      "object": 11,
+      "confidence": 0.06002635136246681
+    },
+    {
+      "subject": 0,
+      "predicate": "holding",
+      "object": 22,
+      "confidence": 0.059962254017591476
+    },
+    {
+      "subject": 15,
+      "predicate": "held by",
+      "object": 5,
+      "confidence": 0.059939008206129074
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 9,
+      "confidence": 0.05984270200133324
+    },
+    {
+      "subject": 14,
+      "predicate": "next to",
+      "object": 1,
+      "confidence": 0.05983315780758858
+    },
+    {
+      "subject": 21,
+      "predicate": "with",
+      "object": 5,
+      "confidence": 0.05944497510790825
+    },
+    {
+      "subject": 8,
+      "predicate": "of",
+      "object": 1,
+      "confidence": 0.059410758316516876
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 20,
+      "confidence": 0.05915621295571327
+    },
+    {
+      "subject": 22,
+      "predicate": "on top of",
+      "object": 10,
+      "confidence": 0.059091344475746155
+    },
+    {
+      "subject": 16,
+      "predicate": "behind",
+      "object": 15,
+      "confidence": 0.05886786803603172
+    },
+    {
+      "subject": 0,
+      "predicate": "has",
+      "object": 14,
+      "confidence": 0.05843717232346535
+    },
+    {
+      "subject": 19,
+      "predicate": "of",
+      "object": 2,
+      "confidence": 0.05822987109422684
+    },
+    {
+      "subject": 21,
+      "predicate": "with",
+      "object": 22,
+      "confidence": 0.058008015155792236
+    },
+    {
+      "subject": 13,
+      "predicate": "behind",
+      "object": 6,
+      "confidence": 0.0579373724758625
+    },
+    {
+      "subject": 12,
+      "predicate": "next to",
+      "object": 3,
+      "confidence": 0.057887960225343704
+    },
+    {
+      "subject": 13,
+      "predicate": "with",
+      "object": 15,
+      "confidence": 0.05787866190075874
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 6,
+      "confidence": 0.057755015790462494
+    },
+    {
+      "subject": 14,
+      "predicate": "next to",
+      "object": 4,
+      "confidence": 0.05768188089132309
+    },
+    {
+      "subject": 6,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.0576176792383194
+    },
+    {
+      "subject": 20,
+      "predicate": "next to",
+      "object": 6,
+      "confidence": 0.057405635714530945
+    },
+    {
+      "subject": 19,
+      "predicate": "on",
+      "object": 9,
+      "confidence": 0.057337772101163864
+    },
+    {
+      "subject": 20,
+      "predicate": "on",
+      "object": 14,
+      "confidence": 0.05730792507529259
+    },
+    {
+      "subject": 11,
+      "predicate": "next to",
+      "object": 2,
+      "confidence": 0.05728810653090477
+    },
+    {
+      "subject": 20,
+      "predicate": "on",
+      "object": 22,
+      "confidence": 0.057116247713565826
+    },
+    {
+      "subject": 4,
+      "predicate": "holding",
+      "object": 20,
+      "confidence": 0.05710955709218979
+    },
+    {
+      "subject": 9,
+      "predicate": "in",
+      "object": 6,
+      "confidence": 0.05702834576368332
+    },
+    {
+      "subject": 10,
+      "predicate": "has",
+      "object": 23,
+      "confidence": 0.05674866959452629
+    },
+    {
+      "subject": 4,
+      "predicate": "sitting on",
+      "object": 13,
+      "confidence": 0.05663788318634033
+    },
+    {
+      "subject": 11,
+      "predicate": "next to",
+      "object": 1,
+      "confidence": 0.05653974413871765
+    },
+    {
+      "subject": 15,
+      "predicate": "in",
+      "object": 17,
+      "confidence": 0.05641695111989975
+    },
+    {
+      "subject": 0,
+      "predicate": "behind",
+      "object": 1,
+      "confidence": 0.056390486657619476
+    },
+    {
+      "subject": 20,
+      "predicate": "on",
+      "object": 7,
+      "confidence": 0.05631135404109955
+    },
+    {
+      "subject": 11,
+      "predicate": "on top of",
+      "object": 10,
+      "confidence": 0.05627364665269852
+    },
+    {
+      "subject": 11,
+      "predicate": "with",
+      "object": 9,
+      "confidence": 0.05620400607585907
+    },
+    {
+      "subject": 7,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.056079477071762085
+    },
+    {
+      "subject": 7,
+      "predicate": "of",
+      "object": 6,
+      "confidence": 0.05591239780187607
+    },
+    {
+      "subject": 17,
+      "predicate": "on",
+      "object": 10,
+      "confidence": 0.05591142922639847
+    },
+    {
+      "subject": 21,
+      "predicate": "has",
+      "object": 7,
+      "confidence": 0.05580298602581024
+    },
+    {
+      "subject": 2,
+      "predicate": "with",
+      "object": 0,
+      "confidence": 0.05560891702771187
+    },
+    {
+      "subject": 5,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.05554578825831413
+    },
+    {
+      "subject": 2,
+      "predicate": "sitting on",
+      "object": 13,
+      "confidence": 0.05553175136446953
+    },
+    {
+      "subject": 19,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.054969631135463715
+    },
+    {
+      "subject": 2,
+      "predicate": "next to",
+      "object": 3,
+      "confidence": 0.054936911910772324
+    },
+    {
+      "subject": 6,
+      "predicate": "holding",
+      "object": 20,
+      "confidence": 0.05472266301512718
+    },
+    {
+      "subject": 9,
+      "predicate": "on",
+      "object": 6,
+      "confidence": 0.054702065885066986
+    },
+    {
+      "subject": 22,
+      "predicate": "next to",
+      "object": 21,
+      "confidence": 0.054469287395477295
+    },
+    {
+      "subject": 2,
+      "predicate": "has",
+      "object": 20,
+      "confidence": 0.054373741149902344
+    },
+    {
+      "subject": 15,
+      "predicate": "in",
+      "object": 16,
+      "confidence": 0.05434190854430199
+    },
+    {
+      "subject": 5,
+      "predicate": "next to",
+      "object": 3,
+      "confidence": 0.054335206747055054
+    },
+    {
+      "subject": 11,
+      "predicate": "with",
+      "object": 19,
+      "confidence": 0.05418062582612038
+    },
+    {
+      "subject": 12,
+      "predicate": "has",
+      "object": 5,
+      "confidence": 0.05399010702967644
+    },
+    {
+      "subject": 14,
+      "predicate": "behind",
+      "object": 12,
+      "confidence": 0.05358787998557091
+    },
+    {
+      "subject": 0,
+      "predicate": "behind",
+      "object": 2,
+      "confidence": 0.05358380824327469
+    },
+    {
+      "subject": 22,
+      "predicate": "next to",
+      "object": 13,
+      "confidence": 0.05354559049010277
+    },
+    {
+      "subject": 23,
+      "predicate": "of",
+      "object": 9,
+      "confidence": 0.05345695838332176
+    },
+    {
+      "subject": 0,
+      "predicate": "behind",
+      "object": 4,
+      "confidence": 0.053347114473581314
+    },
+    {
+      "subject": 20,
+      "predicate": "on",
+      "object": 0,
+      "confidence": 0.05303153023123741
+    },
+    {
+      "subject": 10,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.0529177263379097
+    },
+    {
+      "subject": 10,
+      "predicate": "next to",
+      "object": 3,
+      "confidence": 0.052897267043590546
+    },
+    {
+      "subject": 23,
+      "predicate": "of",
+      "object": 6,
+      "confidence": 0.0527992881834507
+    },
+    {
+      "subject": 22,
+      "predicate": "on",
+      "object": 4,
+      "confidence": 0.05258091539144516
+    },
+    {
+      "subject": 19,
+      "predicate": "on top of",
+      "object": 18,
+      "confidence": 0.05254746973514557
+    },
+    {
+      "subject": 1,
+      "predicate": "behind",
+      "object": 2,
+      "confidence": 0.052145522087812424
+    },
+    {
+      "subject": 12,
+      "predicate": "near",
+      "object": 11,
+      "confidence": 0.051891788840293884
+    },
+    {
+      "subject": 22,
+      "predicate": "next to",
+      "object": 3,
+      "confidence": 0.05173582211136818
+    },
+    {
+      "subject": 21,
+      "predicate": "with",
+      "object": 6,
+      "confidence": 0.05151642486453056
+    },
+    {
+      "subject": 14,
+      "predicate": "next to",
+      "object": 2,
+      "confidence": 0.05123721435666084
+    },
+    {
+      "subject": 11,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.05121500417590141
+    },
+    {
+      "subject": 10,
+      "predicate": "with",
+      "object": 11,
+      "confidence": 0.051073137670755386
+    },
+    {
+      "subject": 11,
+      "predicate": "has",
+      "object": 23,
+      "confidence": 0.05106242001056671
+    },
+    {
+      "subject": 9,
+      "predicate": "holding",
+      "object": 15,
+      "confidence": 0.05103367194533348
+    },
+    {
+      "subject": 8,
+      "predicate": "behind",
+      "object": 3,
+      "confidence": 0.05101895332336426
+    },
+    {
+      "subject": 14,
+      "predicate": "next to",
+      "object": 6,
+      "confidence": 0.05098883807659149
+    },
+    {
+      "subject": 22,
+      "predicate": "next to",
+      "object": 1,
+      "confidence": 0.050828803330659866
+    },
+    {
+      "subject": 11,
+      "predicate": "next to",
+      "object": 4,
+      "confidence": 0.05079232528805733
+    },
+    {
+      "subject": 7,
+      "predicate": "held by",
+      "object": 1,
+      "confidence": 0.05073121562600136
+    },
+    {
+      "subject": 18,
+      "predicate": "with",
+      "object": 19,
+      "confidence": 0.05068250000476837
+    },
+    {
+      "subject": 8,
+      "predicate": "on top of",
+      "object": 18,
+      "confidence": 0.050628144294023514
+    },
+    {
+      "subject": 7,
+      "predicate": "in",
+      "object": 9,
+      "confidence": 0.050606437027454376
+    },
+    {
+      "subject": 5,
+      "predicate": "has",
+      "object": 14,
+      "confidence": 0.05047009512782097
+    },
+    {
+      "subject": 0,
+      "predicate": "in",
+      "object": 16,
+      "confidence": 0.050104591995477676
+    }
+  ]
+}

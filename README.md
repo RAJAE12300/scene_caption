@@ -149,7 +149,7 @@ scene-caption/
 
 ## 🙌 Credits
 
-Developed by **Rajae & Khadija** as part of a project on grounded image captioning, multilingual translation, and speech synthesis.
+Developed by **Rajae ** as part of a project on grounded image captioning, multilingual translation, and speech synthesis.
 
 - [Ollama](https://ollama.com/) for local LLM inference
 - [Piper](https://github.com/rhasspy/piper) for French text-to-speech

@@ -4,7 +4,7 @@
 
 Scene Caption turns an image into a rich, factually-grounded English caption, translates it to French, and generates natural French speech from it — all through a simple Gradio interface.
 
-Built by **Rajae & Khadija**.
+Built by FDILI RAJAE.
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Gradio](https://img.shields.io/badge/UI-Gradio-orange)
